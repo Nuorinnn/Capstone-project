@@ -1,0 +1,95 @@
+.customers-say-section {
+  padding: 60px 20px;
+  background-color: #fdf5eb; /* lighter, fresher background */
+  color: #495e57;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Section title */
+.section-title {
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* Reviews container: flexible and responsive */
+.reviews-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Individual review card */
+.review-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  flex: 1 1 280px; /* responsive width */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Card hover effect */
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+/* Quote icon */
+.review-card::before {
+  content: '“';
+  font-size: 40px;
+  color: #f4ce14;
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-family: 'Georgia', serif;
+}
+
+/* Review comment */
+.review-comment {
+  font-size: 16px;
+  font-style: italic;
+  margin: 0 0 15px 0;
+  line-height: 1.6;
+  color: #333;
+  padding-left: 30px; /* offset for quote icon */
+}
+
+/* Reviewer name */
+.reviewer-name {
+  font-size: 14px;
+  font-weight: 700;
+  text-align: right;
+  color: #495e57;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .review-card {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 576px) {
+  .review-card {
+    flex: 1 1 100%;
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+}
