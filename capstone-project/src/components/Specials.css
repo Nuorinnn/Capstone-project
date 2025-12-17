@@ -1,78 +1,58 @@
 .specials-section {
-  padding: 60px 20px;
+  padding: 50px 20px;
   background-color: #fff;
-  text-align: center;
+  text-align: center; /* center text and images */
   color: #495e57;
-  font-family: 'Arial', sans-serif;
 }
 
-/* Section title */
 .section-title {
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 800;
   text-transform: uppercase;
-  margin-bottom: 40px;
-  letter-spacing: 1px;
-  color: #333;
+  margin-bottom: 30px;
 }
 
-/* Container for image cards */
+/* Container for the images */
 .specials-container {
   display: flex;
-  justify-content: center;
-  gap: 24px;
-  flex-wrap: wrap;
-  max-width: 1000px;
-  margin: 0 auto;
+  justify-content: center; 
+  gap: 15px; 
+  flex-wrap: wrap; 
+  max-width: 900px; 
+  margin: 0 auto; 
 }
 
-/* Individual image card */
+/* Each image card */
 .special-card {
-  flex: 1 1 30%;
-  border-radius: 16px;
+  flex: 1 1 30%; 
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  max-width: 280px;
-  position: relative;
-  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 250px; 
 }
 
-/* Images inside card */
 .special-card img {
   width: 100%;
   height: auto;
   display: block;
-  transition: transform 0.3s ease;
 }
 
 /* Hover effect */
 .special-card:hover {
-  transform: translateY(-6px) scale(1.03);
-  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
-.special-card:hover img {
-  transform: scale(1.05);
-}
 
-/* Responsiveness
- */
 @media (max-width: 1024px) {
   .special-card {
-    flex: 1 1 45%;
+    flex: 1 1 40%;
   }
 }
 
 @media (max-width: 768px) {
   .special-card {
     flex: 1 1 80%;
-  }
-}
-
-@media (max-width: 480px) {
-  .section-title {
-    font-size: 24px;
-    margin-bottom: 30px;
   }
 }

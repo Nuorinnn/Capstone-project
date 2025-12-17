@@ -1,0 +1,142 @@
+/* 
+   Hero Section
+= */
+.hero {
+  background: linear-gradient(135deg, #495e57 0%, #495e57 100%);
+  padding: 80px 20px;
+  text-align: center;
+  color: #f4ce14;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.display-title {
+  font-family: 'Markazi Text', serif;
+  font-size: 64px;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-family: 'Markazi Text', serif;
+  font-size: 32px;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 1.5rem;
+}
+
+.btn-hero {
+  background-color: #f4ce14;
+  color: #495e57;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-hero:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+/* 
+   Card Grids
+*/
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* 
+   Cards
+*/
+.card {
+  background-color: #EDEFEE;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+
+
+.highlight {
+  font-weight: bold;
+  color: #F4CE14;
+  font-size: 18px;
+}
+/*  Booking & Specials Sections*/
+.booking-section,
+.specials-section {
+  padding: 50px 20px;
+  background-color: #fff;
+  color: #495e57;
+}
+
+.section-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+
+/*
+   Buttons
+ */
+.btn {
+  background-color: #F4CE14;
+  color: #495E57;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background-color: #EE9972;
+  transform: scale(1.05);
+}
+
+/*
+   Responsive
+*/
+@media (max-width: 768px) {
+  .display-title {
+    font-size: 48px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 60px 10px;
+  }
+}

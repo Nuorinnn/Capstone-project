@@ -1,11 +1,13 @@
-export default function Header({ navigate }) {
-return (
-<header>
-<h1>Little Lemon</h1>
-<nav>
-<button onClick={() => navigate("home")}>Home</button>
-<button onClick={() => navigate("booking")}>Book</button>
-</nav>
-</header>
-);
+import { Link } from "react-router-dom";
+function Header() {
+  return (
+    <header className="navbar">
+      <ul>
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/booking">Book a Table</Link></li>
+      </ul>
+    </header>
+  );
 }
+
+export default Header;
